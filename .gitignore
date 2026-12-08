@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local research data and generated outputs
+/data/*
+!/data/.gitkeep
+/results/*
+!/results/.gitkeep
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local environment files and credentials
+.env.*
+!.env.example
+.conda/
+.netrc
+credentials.json
+credentials*.json
+service-account*.json
+secrets.toml
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
